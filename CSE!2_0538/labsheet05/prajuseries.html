@@ -1,0 +1,85 @@
+<!--  <html>
+<head>
+<title>Fibonacci Series</title>
+</head>
+<body>
+
+<h2>Enter a Number</h2>
+<input type="number" id="numInput" placeholder="Enter a positive number">
+<button onclick="generateFibonacci()">Submit</button>
+
+<script type="text/javascript">
+function generateFibonacci() {
+
+var fib1=0,fib2=1,fib=0;
+var num = document.getElementById("numInput").value;
+
+if(num != null && num > 0 )
+{
+document.write("<h1>The first "+num+" numbers in the fibonacci series </h1>");
+if(num==1)
+document.write("<h2> "+ fib1 + "</h2>");
+else
+{
+document.write("<h2>" + fib1 + "</h2>");
+document.write("<h2>" + fib2 + "</h2>");
+}
+for(i=3;i<=num; i++)
+{
+fib= fib1 + fib2;
+document.write("<h2> " + fib + "</h2>");
+fib1=fib2;
+fib2=fib;
+}
+}
+else
+alert("Invalid Input");
+
+}
+</script>
+
+</body>
+</html>  -->
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fibonacci Series</title>
+</head>
+<body>
+
+<h3>Enter a number:</h3>
+<input type="number" id="num">
+<button id="submitBtn">Submit</button>
+
+<div id="display"></div>
+
+<script type="text/javascript">
+    document.getElementById("submitBtn").addEventListener("click", () => {
+        const input = document.getElementById("num").value;
+        const display = document.getElementById("display");
+        const num = parseInt(input);
+
+       display.innerHTML = "";
+
+        if (!isNaN(num) && num > 0) {
+            display.innerHTML += `<h1>The first ${num} numbers:</h1>`;
+            
+            let fib1 = 0, fib2 = 1;
+
+            for (let i = 1; i <= num; i++) {
+                display.innerHTML += `<h2>${fib1}</h2>`;
+                
+                // Using destructuring to swap values (shorter than using a temp variable)
+                [fib1, fib2] = [fib2, fib1 + fib2];
+            }
+        } else {
+            alert("Please enter a valid positive number.");
+        }
+    });
+</script>
+
+</body>
+</html>

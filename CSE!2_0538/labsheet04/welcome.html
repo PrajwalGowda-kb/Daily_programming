@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INPUT TYPES</title>
+    
+
+<center>
+    <h2>In-Put Types</h2>
+</center>
+<style>
+    .pra{
+        text-align: "left";
+        background: #c28eae;
+        margin:60px;
+        padding:60px;
+
+    }
+</style>
+</head>
+<body>
+    <form action="welcome1.html" method="post" enctype="multipart/form-data">
+        <section class="pra">
+            <div>
+                 Name:<input type="text" name="fname" value="PRAJWAL" placeholder="First name">
+                <input type="text" name="lname" placeholder="Last name">
+            </div>
+            <br><br>
+            Date: <input type="date" name="dob"><br><br>
+            Time: <input type="time" name="time"><br><br>
+            Date & time: <input type="datetime-local" name="Date & time"><br><br>
+            Month: <input type="month" name="month"><br><br>
+            Password: <input type="password" name="password" placeholder="Enter your password"><br><br>
+            Conform password: <input type="password" name="cpassword" placeholder="Enter your conform password"><br><br>
+            Email: <input type="email" name="email" placeholder="enter your email id"><br><br>
+            Web site: <input type="url" id="website" name="website" placeholder="url"><br><br>
+            <div>
+                Phone NO.: <input type="text" value="+91" size="2">
+                            <input type="text" name="phone" placeholder="Enter your Phone number">
+            </div><br><br>
+            <div>
+                Department:<input type="checkbox" name="dept" value="CSE">CSE
+                <input type="checkbox" name="dept" value="ECE">ECE
+                <input type="checkbox" name="dept" value="EEE">EEE
+            </div><br><br>
+            <div>
+                Gender: <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Female
+                <input type="radio" name="gender">Other
+            </div><br><br>
+            <div>Course:
+                <select>
+                    <option>----Select Current Course----</option>
+                    <option>B.Tech</option>
+                    <option>M.Tech</option>
+                    <option>MBA</option>
+                </select>
+            </div><br><br>
+            Upload Photo: <input type="file"><br><br>
+            City: <input type="text" placeholder="Enter your city"><br><br>
+            Address: <textarea rows="4" cols="40" placeholder="Enter Address here..."></textarea><br><br>
+            
+    <div colspan="4" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </div>
+
+        </section>
+
+
+    </form>
+</body>
+</html>

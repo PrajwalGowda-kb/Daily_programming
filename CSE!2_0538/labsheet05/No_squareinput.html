@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number and its squares</title>
+</head>
+<body>
+
+<h2>Enter a Number</h2>
+<input type="number" id="numInput" placeholder="Enter a positive number">
+<button onclick="SquareofNo()">Submit</button>
+
+<script type="text/javascript">
+function SquareofNo() {
+var num = document.getElementById("numInput").value;
+if (num != null && num > 0) {
+
+    document.write("<h2>Number and its Squares are</h2>");
+
+    for (var i = 1; i <= num; i++) {
+        document.write(i + " ^ 2 = " + (i * i) + "<br>");
+    }
+
+} else {
+    document.write("Please enter a positive number.");
+}
+}
+</script>
+
+</body>
+</html>

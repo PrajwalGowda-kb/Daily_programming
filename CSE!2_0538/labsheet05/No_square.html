@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number and its squares</title>
+</head>
+<body>
+
+<script type="text/javascript">
+var num = parseInt(prompt("Enter a number : \n", ""), 10);
+
+if (num != null && num > 0) {
+
+    document.write("<h2>Number and its Squares are</h2>");
+
+    for (var i = 1; i <= num; i++) {
+        document.write(i + " ^ 2 = " + (i * i) + "<br>");
+    }
+
+} else {
+    document.write("Please enter a positive number.");
+}
+</script>
+
+</body>
+</html>
